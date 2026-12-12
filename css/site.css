@@ -1395,3 +1395,5 @@ form.is-bezig button[type="submit"] { opacity: .6; pointer-events: none; }
 
 /* livegang: placeholders [X] verbergen tot Jasper ze invult */
 :is(p,li,h1,h2,h3,h4,div,span,a,figure,article,dd,dt,small,strong):has(> .x){display:none!important}
+.greviews,:has(> .greviews__g){display:none!important}
+:is(b,em,i):has(> .x){display:none!important}
