@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#03302f">
 <link rel="icon" href="img/koekoek-icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=20261212c">
+<link rel="stylesheet" href="css/site.css?v=20261212d">
 <link rel="stylesheet" href="components/motion/motion.css">
 <script>document.documentElement.classList.add('js');if(/[?&]font=franklin(&|$)/.test(location.search))document.documentElement.classList.add('font-franklin');if(location.hash==='#medewerkers')location.replace('medewerkers.html');</script>
 </head>
@@ -163,16 +163,255 @@
   </div>
 </section>
 
-<!-- ============ Kennismaking (herhaalde CTA) ============ -->
-<section class="kwal" aria-labelledby="kwal-kop">
-  <div class="kwal__paneel fade">
-    <div class="kwal__tekst">
-      <h2 id="kwal-kop">Benieuwd of dit voor jouw bedrijf werkt?</h2>
-      <p>Jasper komt bij je langs en kijkt vrijblijvend mee. Samen spreken we af wat de pilot moet opleveren.</p>
+<!-- ============ Al een bureau geprobeerd? ============ -->
+<section class="sectie bureaus" id="bureaus">
+  <div class="wrap">
+    <div class="bureaus__grid">
+      <div class="bureaus__tekst fade">
+        <p class="kicker">Herkenbaar?</p>
+        <h2>Al eens een groot bureau geprobeerd?</h2>
+        <p class="bureaus__lead">Elke maand een urenfactuur, een achterhaalde werkwijze en weinig concreet resultaat.</p>
+        <p class="bureaus__anders">Wij doen het anders.</p>
+      </div>
+      <div class="bureaus__beeld fade">
+        <article class="vskaart vskaart--oud">
+          <p class="vskaart__label">Het grote bureau</p>
+          <h3>Uren schrijven en hopen op resultaat.</h3>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Betalen per geschreven uur</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Achterhaalde aanpak</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Onduidelijk wat het oplevert</li>
+          </ul>
+        </article>
+        <article class="vskaart vskaart--nieuw">
+          <p class="vskaart__label"><img src="img/koekoek-wit.svg" alt="Koekoek Creative" width="106" height="15" loading="lazy"></p>
+          <h3>Zien wat elke euro oplevert.</h3>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Resultaat tot op de euro</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Geen langetermijncontract</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Eén aanspreekpunt</li>
+          </ul>
+        </article>
+      </div>
     </div>
-    <div class="kwal__acts">
-      <button class="btn btn--wit" type="button" data-open="kennismaking">Plan een kennismaking op locatie<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-      <button class="tekstlink" type="button" data-open="terugbel">Terugbelverzoek Jasper <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ Stelling (woord voor woord) ============ -->
+<section class="stelling" aria-label="Waar het om gaat">
+  <div class="stelling__vast">
+    <p class="stelling__zin" data-woorden>Marketing moet geld opleveren. En dat moet je tot de euro kunnen narekenen.</p>
+  </div>
+</section>
+
+<!-- ============ Waar we in geloven ============ -->
+<section class="sectie geloven" id="geloven">
+  <div class="wrap">
+    <div class="geloven__grid">
+      <div class="sectiekop geloven__kop fade">
+        <p class="kicker">Waar we voor staan</p>
+        <h2>Elke euro marketing <span class="zacht">moet je kunnen narekenen.</span></h2>
+      </div>
+      <ol class="overtuiging">
+        <li class="fade">
+          <span class="overtuiging__nr">01</span>
+          <div><h3>Je stopt geld in marketing om er meer uit te halen.</h3><p>Dan wil je per euro zien wat het oplevert. Anders weet je nog steeds niet of iets werkt.</p></div>
+        </li>
+        <li class="fade">
+          <span class="overtuiging__nr">02</span>
+          <div><h3>Korte lijnen, slim gebruik van AI en harde cijfers.</h3><p>We zetten AI in waar het werk sneller of beter wordt. Je schakelt rechtstreeks met degene die aan je campagnes werkt, en ziet elke lead en advertentie-euro terug in je rapport.</p></div>
+        </li>
+        <li class="fade">
+          <span class="overtuiging__nr">03</span>
+          <div><h3>Jouw eigen marketingafdeling op afstand.</h3><p>Wil je groeien in klanten, dan pakken we SEO, landingspagina's, Meta Ads, Google Ads, video en maatwerk-tools op. Zoek je mensen, dan draaien we social recruiting op basis van no cure no pay.</p></div>
+        </li>
+      </ol>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ Het systeem ============ -->
+<section class="sectie systeem" id="werkwijze">
+  <div class="wrap">
+    <div class="sectiekop sectiekop--breed fade">
+      <p class="kicker">Werkwijze</p>
+      <h2>Regie en grip, <span class="zacht">van A tot Z.</span></h2>
+      <p class="lead">We pakken je aanbod, advertenties, website en metingen samen op. Zo nemen we zelf verantwoordelijkheid voor het resultaat.</p>
+    </div>
+    <ol class="keten fade" aria-label="De keten van aanbod tot resultaat">
+      <li class="schakel" style="--n:0"><span class="schakel__nr">A</span><b>Aanbod</b><small>Wat je verkoopt en aan wie</small></li>
+      <li class="schakel" style="--n:1"><b>Advertentie</b><small>Meta en Google</small>
+        <ul class="kanalen" aria-hidden="true"><li><svg><use href="#i-meta"/></svg></li><li><svg><use href="#i-googleads"/></svg></li></ul></li>
+      <li class="schakel" style="--n:2"><b>Website</b><small>De landingspagina</small></li>
+      <li class="schakel" style="--n:3"><b>Meting en opvolging</b><small>Tag Manager, GA4 en wat er met elke lead gebeurt</small></li>
+      <li class="schakel schakel--eind" style="--n:4"><span class="schakel__nr">Z</span><b>Resultaat in euro's</b><small>Wat het kostte en wat het opleverde</small></li>
+    </ol>
+    <p class="regie__slot fade">Het resultaat klopt pas als elke schakel klopt. <span class="zacht">Daarom nemen wij de hele keten in handen.</span></p>
+  </div>
+</section>
+
+<!-- ============ Diensten ============ -->
+<section class="sectie diensten" id="diensten">
+  <div class="wrap">
+    <div class="grootkop fade">
+      <h2>Wat je krijgt.</h2>
+      <p>We draaien als jouw marketingafdeling. <span class="groen">Van SEO en advertenties tot landingspagina's, meting en video.</span> Je kiest alleen wat je nodig hebt.</p>
+    </div>
+    <div class="dgrid">
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17"/></svg>SEO</span><span class="dkaart__nr">01</span></div>
+          <h3>Gevonden worden door zoekende klanten</h3>
+          <p>We zoeken uit waar jouw doelgroep op zoekt en bouwen pagina's die daarop scoren in Google.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3.5" width="14" height="13" rx="2"/><path d="M6.5 8h7M6.5 11h4.5"/></svg>Landingspagina's</span><span class="dkaart__nr">02</span></div>
+          <h3>Pagina's die aanvragen opleveren</h3>
+          <p>Voor elk aanbod een gerichte pagina in de taal van je klant, met één duidelijke volgende stap.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li><li title="Google Ads"><svg aria-hidden="true"><use href="#i-googleads"/></svg><span class="sr">Google Ads</span></li><li title="Meta"><svg aria-hidden="true"><use href="#i-meta"/></svg><span class="sr">Meta</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16l4.5-12 3 8 2-4L17 16"/></svg>Google Ads</span><span class="dkaart__nr">03</span></div>
+          <h3>Zichtbaar op het moment dat iemand zoekt</h3>
+          <p>Doelgerichte zoekcampagnes in Google, waarbij je per campagne ziet wat een lead kost.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Google Ads"><svg aria-hidden="true"><use href="#i-googleads"/></svg><span class="sr">Google Ads</span></li><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4"/><circle cx="10" cy="10" r="3"/><circle cx="14" cy="6" r=".6"/></svg>Meta Ads</span><span class="dkaart__nr">04</span></div>
+          <h3>Opvallen op Facebook en Instagram</h3>
+          <p>Van eerste idee en beeldmateriaal tot lopende campagnes die aanvragen binnenhalen.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Meta"><svg aria-hidden="true"><use href="#i-meta"/></svg><span class="sr">Meta</span></li><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16V9M10 16V4M16 16v-5"/></svg>Tracking en meting</span><span class="dkaart__nr">05</span></div>
+          <h3>Elke aanvraag en euro doorgemeten</h3>
+          <p>We richten Google Tag Manager, GA4 en conversies naar Google Ads en Meta strak in. Alle cijfers verschijnen in je klantportaal.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Google Tag Manager"><svg aria-hidden="true"><use href="#i-gtm"/></svg><span class="sr">Google Tag Manager</span></li><li title="Google Analytics"><svg aria-hidden="true"><use href="#i-ga"/></svg><span class="sr">Google Analytics</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 15.5l8.5-8.5 2.5 2.5L6.5 18H4v-2.5zM11 5l2-2 4 4-2 2"/></svg>Video en ontwerp</span><span class="dkaart__nr">06</span></div>
+          <h3>Video en vormgeving in jouw stijl</h3>
+          <p>Van ruwe opnames tot gemonteerde video's en van eerste schets tot kant-en-klaar advertentiebeeld.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li><li title="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="sr">LinkedIn</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2.5" width="9" height="15" rx="2"/><path d="M9 8l3 2-3 2z"/></svg>Shortform content</span><span class="dkaart__nr">07</span></div>
+          <h3>Korte video's voor Reels, TikTok en Shorts</h3>
+          <p>Van idee en script tot snelle montage.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube Shorts"><svg aria-hidden="true"><use href="#i-shorts"/></svg><span class="sr">YouTube Shorts</span></li></ul>
+        </div>
+      </article>
+      <article class="dkaart dkaart--3 fade">
+        <div class="dkaart__in">
+          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M8.5 7.8l3.5 2.2-3.5 2.2z"/></svg>Video-ads</span><span class="dkaart__nr">08</span></div>
+          <h3>Video's die de juiste kijker stoppen</h3>
+          <p>Video-advertenties die in de eerste seconden meteen de aandacht pakken.</p>
+          <ul class="kanalen" aria-label="Kanalen"><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li></ul>
+        </div>
+      </article>
+
+      <article class="uitgelicht fade">
+        <div class="uitgelicht__tekst">
+          <span class="chip chip--mint">Uitgelicht · maatwerk-tools</span>
+          <h3>Een tool die je team 20 uur per week bespaart.</h3>
+          <p>Voor Bremer Dakkapellen ontwikkelden we een inmeet- en offertemodule met 3D-ontwerp. De adviseur vult bij de klant de maten in, het ontwerp beweegt mee en de offerte rolt er direct als PDF uit.</p>
+          <dl class="cijfers cijfers--licht">
+            <div><dt><span data-tel="19">19</span> uur</dt><dd>per week bespaard</dd></div>
+            <div><dt>+<span data-tel="23">23</span>%</dt><dd>meer offertes worden een opdracht</dd></div>
+          </dl>
+          <a class="btn btn--wit" href="#case-bremer">Bekijk de case<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+        <div class="uitgelicht__beeld">
+          <div class="laptop">
+            <div class="laptop__scherm"><div data-motion="tool-bremer"></div></div>
+            <div class="laptop__voet"></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Klantportaal en maandrapport ============ -->
+<section class="sectie krijgen" id="portaal">
+  <div class="krijgen__paneel">
+    <div class="wrap">
+      <div class="sectiekop sectiekop--breed fade">
+        <p class="kicker kicker--mint">Klantportaal en maandrapport</p>
+        <h2>Elke euro terug te zien in je eigen klantportaal.</h2>
+      </div>
+
+      <div class="kgrid">
+        <article class="kkaart kkaart--portaal fade">
+          <div class="kkaart__tekst">
+            <h3>Je eigen klantportaal</h3>
+            <p>Bekijk op elk moment wat we hebben afgerond, wat er op de planning staat en hoeveel uur er is gewerkt.</p>
+          </div>
+          <div class="browser browser--donker" role="img" aria-label="Voorbeeld van het klantportaal met fictieve gegevens">
+            <div class="browser__balk"><i></i><i></i><i></i><span>portaal.koekoekcreative.nl</span></div>
+            <div class="portaal" aria-hidden="true">
+              <div class="portaal__menu">
+                <img src="img/koekoek-icon.svg" alt="" width="22" height="16" class="wit">
+                <span class="is-aan">Overzicht</span><span>Planning</span><span>Opgeleverd</span><span>Uren</span><span>Logboek</span>
+              </div>
+              <div class="portaal__hoofd">
+                <p class="portaal__kicker">Voorbeeldbedrijf BV · december</p>
+                <p class="portaal__h">Dit is er deze maand gedaan</p>
+                <div class="portaal__tegels">
+                  <div><span>Opgeleverd</span><b>6</b><i style="--w:75%"></i></div>
+                  <div><span>Uren gewerkt</span><b>14,5</b><i style="--w:58%"></i></div>
+                  <div><span>Open actiepunten</span><b>2</b><i style="--w:25%"></i></div>
+                </div>
+                <ul class="portaal__plan">
+                  <li><span>Landingspagina voorjaarsactie</span><em class="is-klaar">klaar</em></li>
+                  <li><span>Zoekcampagne opnieuw ingericht</span><em class="is-bezig">bezig</em></li>
+                  <li><span>Drie video-ads voor Meta</span><em class="is-bezig">bezig</em></li>
+                  <li><span>SEO-pagina's ronde 2</span><em>gepland</em></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="voorbeeld">Voorbeeld met fictieve gegevens</p>
+        </article>
+
+        <article class="kkaart kkaart--rapport fade">
+          <div class="kkaart__tekst">
+            <h3>Heldere rapportages en projecties</h3>
+            <p>Elke maand krijg je een overzicht van de advertentiekosten, het aantal leads en de prijs per lead. Inclusief een verwachting voor de maanden daarna.</p>
+          </div>
+          <div class="dia" role="img" aria-label="Voorbeeld van een maandrapport met fictieve cijfers">
+            <p class="dia__kicker">De maand in drie getallen</p>
+            <div class="dia__getallen" aria-hidden="true">
+              <div><b>€ 12.000</b><span>Besteed aan advertenties</span></div>
+              <div><b>410</b><span>Leads via de website</span></div>
+              <div><b>€ 29,27</b><span>Kosten per lead</span></div>
+            </div>
+            <svg class="dia__grafiek" viewBox="0 0 560 180" preserveAspectRatio="none" aria-hidden="true">
+              <path class="dia__raster" d="M0 45h560M0 90h560M0 135h560M0 178h560"/>
+              <path class="dia__lijn" pathLength="1" d="M0 169.5 L10 169.1 L20 168.7 L30 168.2 L40 167.8 L50 167.3 L60 166.7 L70 166.2 L80 165.6 L90 165.0 L100 164.3 L110 163.6 L120 162.8 L130 162.0 L140 161.2 L150 160.3 L160 159.3 L170 158.3 L180 157.3 L190 156.1 L200 154.9 L210 153.6 L220 152.3 L230 150.9 L240 149.3 L250 147.7 L260 146.0 L270 144.2 L280 142.3 L290 140.2 L300 138.0 L310 135.7 L320 133.3 L330 130.7 L340 128.0 L350 125.1 L360 122.0 L370 118.7 L380 115.2"/>
+              <path class="dia__projectie" d="M380 115.2 L390 111.5 L400 107.6 L410 103.5 L420 99.1 L430 94.5 L440 89.5 L450 84.3 L460 78.7 L470 72.8 L480 66.6 L490 59.9 L500 52.9 L510 45.4 L520 37.5 L530 29.1 L540 20.2 L550 10.8 L560 0.8"/>
+              <circle cx="380" cy="115.2" r="5"/>
+            </svg>
+            <div class="dia__voet" aria-hidden="true"><span>Voorbeeldbedrijf BV · marketingupdate</span><span><i></i>Leads <i class="streep"></i>Projectie</span></div>
+          </div>
+          <p class="voorbeeld">Voorbeeld met fictieve cijfers</p>
+        </article>
+
+      </div>
     </div>
   </div>
 </section>
@@ -310,253 +549,16 @@
   </div>
 </section>
 
-<!-- ============ Stelling (woord voor woord) ============ -->
-<section class="stelling" aria-label="Waar het om gaat">
-  <div class="stelling__vast">
-    <p class="stelling__zin" data-woorden>Marketing moet geld opleveren. En dat moet je tot de euro kunnen narekenen.</p>
-  </div>
-</section>
-
-<!-- ============ Waar we in geloven ============ -->
-<section class="sectie geloven" id="geloven">
-  <div class="wrap">
-    <div class="geloven__grid">
-      <div class="sectiekop geloven__kop fade">
-        <p class="kicker">Waar we voor staan</p>
-        <h2>Elke euro marketing <span class="zacht">moet je kunnen narekenen.</span></h2>
-      </div>
-      <ol class="overtuiging">
-        <li class="fade">
-          <span class="overtuiging__nr">01</span>
-          <div><h3>Je stopt geld in marketing om er meer uit te halen.</h3><p>Dan wil je per euro zien wat het oplevert. Anders weet je nog steeds niet of iets werkt.</p></div>
-        </li>
-        <li class="fade">
-          <span class="overtuiging__nr">02</span>
-          <div><h3>Korte lijnen, slim gebruik van AI en harde cijfers.</h3><p>We zetten AI in waar het werk sneller of beter wordt. Je schakelt rechtstreeks met degene die aan je campagnes werkt, en ziet elke lead en advertentie-euro terug in je rapport.</p></div>
-        </li>
-        <li class="fade">
-          <span class="overtuiging__nr">03</span>
-          <div><h3>Jouw eigen marketingafdeling op afstand.</h3><p>Wil je groeien in klanten, dan pakken we SEO, landingspagina's, Meta Ads, Google Ads, video en maatwerk-tools op. Zoek je mensen, dan draaien we social recruiting op basis van no cure no pay.</p></div>
-        </li>
-      </ol>
+<!-- ============ Kennismaking (herhaalde CTA) ============ -->
+<section class="kwal" aria-labelledby="kwal-kop">
+  <div class="kwal__paneel fade">
+    <div class="kwal__tekst">
+      <h2 id="kwal-kop">Benieuwd of dit voor jouw bedrijf werkt?</h2>
+      <p>Jasper komt bij je langs en kijkt vrijblijvend mee. Samen spreken we af wat de pilot moet opleveren.</p>
     </div>
-
-  </div>
-</section>
-
-<!-- ============ Al een bureau geprobeerd? ============ -->
-<section class="sectie bureaus" id="bureaus">
-  <div class="wrap">
-    <div class="bureaus__grid">
-      <div class="bureaus__tekst fade">
-        <p class="kicker">Herkenbaar?</p>
-        <h2>Al eens een groot bureau geprobeerd?</h2>
-        <p class="bureaus__lead">Elke maand een urenfactuur, een achterhaalde werkwijze en weinig concreet resultaat.</p>
-        <p class="bureaus__anders">Wij doen het anders.</p>
-      </div>
-      <div class="bureaus__beeld fade">
-        <article class="vskaart vskaart--oud">
-          <p class="vskaart__label">Het grote bureau</p>
-          <h3>Uren schrijven en hopen op resultaat.</h3>
-          <ul>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Betalen per geschreven uur</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Achterhaalde aanpak</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M7 7l6 6M13 7l-6 6"/></svg>Onduidelijk wat het oplevert</li>
-          </ul>
-        </article>
-        <article class="vskaart vskaart--nieuw">
-          <p class="vskaart__label"><img src="img/koekoek-wit.svg" alt="Koekoek Creative" width="106" height="15" loading="lazy"></p>
-          <h3>Zien wat elke euro oplevert.</h3>
-          <ul>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Resultaat tot op de euro</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Geen langetermijncontract</li>
-            <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6.3 10.3l2.5 2.5 4.9-5.3"/></svg>Eén aanspreekpunt</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Het systeem ============ -->
-<section class="sectie systeem" id="werkwijze">
-  <div class="wrap">
-    <div class="sectiekop sectiekop--breed fade">
-      <p class="kicker">Werkwijze</p>
-      <h2>Regie en grip, <span class="zacht">van A tot Z.</span></h2>
-      <p class="lead">We pakken je aanbod, advertenties, website en metingen samen op. Zo nemen we zelf verantwoordelijkheid voor het resultaat.</p>
-    </div>
-    <ol class="stappen stappen--5">
-      <li class="fade"><span class="stappen__nr">01<i>/05</i></span><h3>Aanbod</h3><p>Scherp krijgen wat je verkoopt en voor wie.</p></li>
-      <li class="fade"><span class="stappen__nr">02<i>/05</i></span><h3>Meta en Google Ads</h3><p>Zoekcampagnes in Google en gerichte advertenties op Facebook en Instagram.</p><ul class="kanalen" aria-label="Kanalen"><li title="Meta"><svg aria-hidden="true"><use href="#i-meta"/></svg><span class="sr">Meta</span></li><li title="Google Ads"><svg aria-hidden="true"><use href="#i-googleads"/></svg><span class="sr">Google Ads</span></li></ul></li>
-      <li class="fade"><span class="stappen__nr">03<i>/05</i></span><h3>Website en landingspagina's</h3><p>Een eigen pagina per aanbod, gericht op directe aanvragen.</p></li>
-      <li class="fade"><span class="stappen__nr">04<i>/05</i></span><h3>Alles meetbaar</h3><p>Google Tag Manager, GA4 en conversiekoppelingen naar Google Ads en Meta.</p><ul class="kanalen" aria-label="Kanalen"><li title="Google Tag Manager"><svg aria-hidden="true"><use href="#i-gtm"/></svg><span class="sr">Google Tag Manager</span></li><li title="Google Analytics"><svg aria-hidden="true"><use href="#i-ga"/></svg><span class="sr">Google Analytics</span></li></ul></li>
-      <li class="fade"><span class="stappen__nr">05<i>/05</i></span><h3>Portaal en rapportage</h3><p>Elke maand helder op een rij wat het kostte en opleverde.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ Klantportaal en maandrapport ============ -->
-<section class="sectie krijgen" id="portaal">
-  <div class="krijgen__paneel">
-    <div class="wrap">
-      <div class="sectiekop sectiekop--breed fade">
-        <p class="kicker kicker--mint">Klantportaal en maandrapport</p>
-        <h2>Elke euro terug te zien in je eigen klantportaal.</h2>
-      </div>
-
-      <div class="kgrid">
-        <article class="kkaart kkaart--portaal fade">
-          <div class="kkaart__tekst">
-            <h3>Je eigen klantportaal</h3>
-            <p>Bekijk op elk moment wat we hebben afgerond, wat er op de planning staat en hoeveel uur er is gewerkt.</p>
-          </div>
-          <div class="browser browser--donker" role="img" aria-label="Voorbeeld van het klantportaal met fictieve gegevens">
-            <div class="browser__balk"><i></i><i></i><i></i><span>portaal.koekoekcreative.nl</span></div>
-            <div class="portaal" aria-hidden="true">
-              <div class="portaal__menu">
-                <img src="img/koekoek-icon.svg" alt="" width="22" height="16" class="wit">
-                <span class="is-aan">Overzicht</span><span>Planning</span><span>Opgeleverd</span><span>Uren</span><span>Logboek</span>
-              </div>
-              <div class="portaal__hoofd">
-                <p class="portaal__kicker">Voorbeeldbedrijf BV · december</p>
-                <p class="portaal__h">Dit is er deze maand gedaan</p>
-                <div class="portaal__tegels">
-                  <div><span>Opgeleverd</span><b>6</b><i style="--w:75%"></i></div>
-                  <div><span>Uren gewerkt</span><b>14,5</b><i style="--w:58%"></i></div>
-                  <div><span>Open actiepunten</span><b>2</b><i style="--w:25%"></i></div>
-                </div>
-                <ul class="portaal__plan">
-                  <li><span>Landingspagina voorjaarsactie</span><em class="is-klaar">klaar</em></li>
-                  <li><span>Zoekcampagne opnieuw ingericht</span><em class="is-bezig">bezig</em></li>
-                  <li><span>Drie video-ads voor Meta</span><em class="is-bezig">bezig</em></li>
-                  <li><span>SEO-pagina's ronde 2</span><em>gepland</em></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <p class="voorbeeld">Voorbeeld met fictieve gegevens</p>
-        </article>
-
-        <article class="kkaart kkaart--rapport fade">
-          <div class="kkaart__tekst">
-            <h3>Heldere rapportages en projecties</h3>
-            <p>Elke maand krijg je een overzicht van de advertentiekosten, het aantal leads en de prijs per lead. Inclusief een verwachting voor de maanden daarna.</p>
-          </div>
-          <div class="dia" role="img" aria-label="Voorbeeld van een maandrapport met fictieve cijfers">
-            <p class="dia__kicker">De maand in drie getallen</p>
-            <div class="dia__getallen" aria-hidden="true">
-              <div><b>€ 12.000</b><span>Besteed aan advertenties</span></div>
-              <div><b>410</b><span>Leads via de website</span></div>
-              <div><b>€ 29,27</b><span>Kosten per lead</span></div>
-            </div>
-            <svg class="dia__grafiek" viewBox="0 0 560 180" preserveAspectRatio="none" aria-hidden="true">
-              <path class="dia__raster" d="M0 45h560M0 90h560M0 135h560M0 178h560"/>
-              <path class="dia__lijn" pathLength="1" d="M0 169.5 L10 169.1 L20 168.7 L30 168.2 L40 167.8 L50 167.3 L60 166.7 L70 166.2 L80 165.6 L90 165.0 L100 164.3 L110 163.6 L120 162.8 L130 162.0 L140 161.2 L150 160.3 L160 159.3 L170 158.3 L180 157.3 L190 156.1 L200 154.9 L210 153.6 L220 152.3 L230 150.9 L240 149.3 L250 147.7 L260 146.0 L270 144.2 L280 142.3 L290 140.2 L300 138.0 L310 135.7 L320 133.3 L330 130.7 L340 128.0 L350 125.1 L360 122.0 L370 118.7 L380 115.2"/>
-              <path class="dia__projectie" d="M380 115.2 L390 111.5 L400 107.6 L410 103.5 L420 99.1 L430 94.5 L440 89.5 L450 84.3 L460 78.7 L470 72.8 L480 66.6 L490 59.9 L500 52.9 L510 45.4 L520 37.5 L530 29.1 L540 20.2 L550 10.8 L560 0.8"/>
-              <circle cx="380" cy="115.2" r="5"/>
-            </svg>
-            <div class="dia__voet" aria-hidden="true"><span>Voorbeeldbedrijf BV · marketingupdate</span><span><i></i>Leads <i class="streep"></i>Projectie</span></div>
-          </div>
-          <p class="voorbeeld">Voorbeeld met fictieve cijfers</p>
-        </article>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Diensten ============ -->
-<section class="sectie diensten" id="diensten">
-  <div class="wrap">
-    <div class="grootkop fade">
-      <h2>Wat je krijgt.</h2>
-      <p>We draaien als jouw marketingafdeling. <span class="groen">Van SEO en advertenties tot landingspagina's, meting en video.</span> Je kiest alleen wat je nodig hebt.</p>
-    </div>
-    <div class="dgrid">
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17"/></svg>SEO</span><span class="dkaart__nr">01</span></div>
-          <h3>Gevonden worden door zoekende klanten</h3>
-          <p>We zoeken uit waar jouw doelgroep op zoekt en bouwen pagina's die daarop scoren in Google.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3.5" width="14" height="13" rx="2"/><path d="M6.5 8h7M6.5 11h4.5"/></svg>Landingspagina's</span><span class="dkaart__nr">02</span></div>
-          <h3>Pagina's die aanvragen opleveren</h3>
-          <p>Voor elk aanbod een gerichte pagina in de taal van je klant, met één duidelijke volgende stap.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li><li title="Google Ads"><svg aria-hidden="true"><use href="#i-googleads"/></svg><span class="sr">Google Ads</span></li><li title="Meta"><svg aria-hidden="true"><use href="#i-meta"/></svg><span class="sr">Meta</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16l4.5-12 3 8 2-4L17 16"/></svg>Google Ads</span><span class="dkaart__nr">03</span></div>
-          <h3>Zichtbaar op het moment dat iemand zoekt</h3>
-          <p>Doelgerichte zoekcampagnes in Google, waarbij je per campagne ziet wat een lead kost.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Google Ads"><svg aria-hidden="true"><use href="#i-googleads"/></svg><span class="sr">Google Ads</span></li><li title="Google"><svg aria-hidden="true"><use href="#i-google"/></svg><span class="sr">Google</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4"/><circle cx="10" cy="10" r="3"/><circle cx="14" cy="6" r=".6"/></svg>Meta Ads</span><span class="dkaart__nr">04</span></div>
-          <h3>Opvallen op Facebook en Instagram</h3>
-          <p>Van eerste idee en beeldmateriaal tot lopende campagnes die aanvragen binnenhalen.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Meta"><svg aria-hidden="true"><use href="#i-meta"/></svg><span class="sr">Meta</span></li><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16V9M10 16V4M16 16v-5"/></svg>Tracking en meting</span><span class="dkaart__nr">05</span></div>
-          <h3>Elke aanvraag en euro doorgemeten</h3>
-          <p>We richten Google Tag Manager, GA4 en conversies naar Google Ads en Meta strak in. Alle cijfers verschijnen in je klantportaal.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Google Tag Manager"><svg aria-hidden="true"><use href="#i-gtm"/></svg><span class="sr">Google Tag Manager</span></li><li title="Google Analytics"><svg aria-hidden="true"><use href="#i-ga"/></svg><span class="sr">Google Analytics</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 15.5l8.5-8.5 2.5 2.5L6.5 18H4v-2.5zM11 5l2-2 4 4-2 2"/></svg>Video en ontwerp</span><span class="dkaart__nr">06</span></div>
-          <h3>Video en vormgeving in jouw stijl</h3>
-          <p>Van ruwe opnames tot gemonteerde video's en van eerste schets tot kant-en-klaar advertentiebeeld.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li><li title="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span class="sr">LinkedIn</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2.5" width="9" height="15" rx="2"/><path d="M9 8l3 2-3 2z"/></svg>Shortform content</span><span class="dkaart__nr">07</span></div>
-          <h3>Korte video's voor Reels, TikTok en Shorts</h3>
-          <p>Van idee en script tot snelle montage.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube Shorts"><svg aria-hidden="true"><use href="#i-shorts"/></svg><span class="sr">YouTube Shorts</span></li></ul>
-        </div>
-      </article>
-      <article class="dkaart dkaart--3 fade">
-        <div class="dkaart__in">
-          <div class="dkaart__top"><span class="chip"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="M8.5 7.8l3.5 2.2-3.5 2.2z"/></svg>Video-ads</span><span class="dkaart__nr">08</span></div>
-          <h3>Video's die de juiste kijker stoppen</h3>
-          <p>Video-advertenties die in de eerste seconden meteen de aandacht pakken.</p>
-          <ul class="kanalen" aria-label="Kanalen"><li title="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="sr">Facebook</span></li><li title="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span class="sr">Instagram</span></li><li title="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span class="sr">TikTok</span></li><li title="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg><span class="sr">YouTube</span></li></ul>
-        </div>
-      </article>
-
-      <article class="uitgelicht fade">
-        <div class="uitgelicht__tekst">
-          <span class="chip chip--mint">Uitgelicht · maatwerk-tools</span>
-          <h3>Een tool die je team 20 uur per week bespaart.</h3>
-          <p>Voor Bremer Dakkapellen ontwikkelden we een inmeet- en offertemodule met 3D-ontwerp. De adviseur vult bij de klant de maten in, het ontwerp beweegt mee en de offerte rolt er direct als PDF uit.</p>
-          <dl class="cijfers cijfers--licht">
-            <div><dt><span data-tel="19">19</span> uur</dt><dd>per week bespaard</dd></div>
-            <div><dt>+<span data-tel="23">23</span>%</dt><dd>meer offertes worden een opdracht</dd></div>
-          </dl>
-          <a class="btn btn--wit" href="#case-bremer">Bekijk de case<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        </div>
-        <div class="uitgelicht__beeld">
-          <div class="laptop">
-            <div class="laptop__scherm"><div data-motion="tool-bremer"></div></div>
-            <div class="laptop__voet"></div>
-          </div>
-        </div>
-      </article>
+    <div class="kwal__acts">
+      <button class="btn btn--wit" type="button" data-open="kennismaking">Plan een kennismaking op locatie<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+      <button class="tekstlink" type="button" data-open="terugbel">Terugbelverzoek Jasper <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
     </div>
   </div>
 </section>
