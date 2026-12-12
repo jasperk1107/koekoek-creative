@@ -1398,4 +1398,18 @@ form.is-bezig button[type="submit"] { opacity: .6; pointer-events: none; }
 .greviews,:has(> .greviews__g){display:none!important}
 :is(b,em,i):has(> .x){display:none!important}
 .hero__trust{margin-top:22px}
-.hero__trust--boven{margin:0 0 26px}
+.hero .hero__trust--boven{margin:clamp(20px,2.6vh,30px) 0 clamp(24px,3vh,34px)}
+@media (min-width:1100px){.hero .hero__trust--boven{flex-wrap:nowrap;white-space:nowrap}}
+.hoe .sectiekop { margin-bottom: clamp(22px, 3vw, 36px); }
+.hoe__stappen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; counter-reset: none; }
+.hoe__stappen li { background: var(--surface); border-radius: var(--r-lg); padding: clamp(22px, 2.2vw, 30px); display: flex; flex-direction: column; gap: 8px; min-height: 250px; }
+.hoe__nr { font-size: 14px; font-weight: 700; color: var(--green-2); font-variant-numeric: tabular-nums; margin-bottom: auto; padding-bottom: 26px; }
+.hoe__stappen .hoe__wie { margin-bottom: 0; font-size: 13px; }
+.hoe__stappen h3 { font-size: clamp(1.15rem, 1.6vw, 1.45rem); font-weight: 600; letter-spacing: -.025em; line-height: 1.15; text-wrap: balance; }
+.hoe__stappen li > p:last-child { font-size: 15.5px; color: var(--muted); line-height: 1.4; }
+.hoe__stappen .hoe__eind { background: var(--ink); color: var(--white); }
+.hoe__stappen .hoe__eind .hoe__nr, .hoe__stappen .hoe__eind .hoe__wie { color: var(--mint); }
+.hoe__stappen .hoe__eind > p:last-child { color: rgba(255, 255, 255, .75); }
+.hoe .hoe__belofte { margin-top: 20px; }
+@media (max-width: 900px) { .hoe__stappen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .hoe__stappen { grid-template-columns: minmax(0, 1fr); } .hoe__stappen li { min-height: 0; } .hoe__nr { padding-bottom: 12px; } }

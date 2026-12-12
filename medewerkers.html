@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#03302f">
 <link rel="icon" href="img/koekoek-icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=20261212e">
+<link rel="stylesheet" href="css/site.css?v=20261212g">
 <link rel="stylesheet" href="components/motion/motion.css">
 <script>document.documentElement.classList.add('js');if(/[?&]font=franklin(&|$)/.test(location.search))document.documentElement.classList.add('font-franklin');</script>
 </head>
@@ -119,12 +119,13 @@
 <!-- ============ Hoe werkt het? ============ -->
 <section class="sectie hoe" id="hoe">
   <div class="wrap">
-    <div class="sectiekop fade"><p class="kicker">Zo werkt het</p></div>
-    <div class="hoe__grid">
-      <article class="hoe__kaart fade"><p class="hoe__wie">Jij</p><p>Jij schiet het advertentiebudget voor. Dat gaat rechtstreeks naar Meta.</p></article>
-      <article class="hoe__kaart hoe__kaart--kc fade"><p class="hoe__wie">Koekoek Creative</p><p>Wij bouwen de vacaturewebsite, maken de advertenties en richten de campagnes en metingen in. Alles op Facebook en Instagram.</p></article>
-    </div>
-    <p class="hoe__uitkomst fade">Neem je iemand aan? Dan sturen we een factuur. <span class="zacht">Anders niet.</span></p>
+    <div class="sectiekop fade"><p class="kicker">Zo werkt het</p><h2>Vier stappen. <span class="zacht">Jij betaalt alleen als het werkt.</span></h2></div>
+    <ol class="hoe__stappen">
+      <li class="fade"><span class="hoe__nr">01</span><p class="hoe__wie">Jij</p><h3>Je schiet het advertentiebudget voor</h3><p>Dat gaat rechtstreeks naar Meta.</p></li>
+      <li class="fade"><span class="hoe__nr">02</span><p class="hoe__wie">Koekoek Creative</p><h3>Wij zetten alles op</h3><p>De vacaturewebsite, de advertenties, de campagnes en de metingen. Op Facebook en Instagram.</p></li>
+      <li class="fade"><span class="hoe__nr">03</span><p class="hoe__wie">Jij</p><h3>Jij voert de gesprekken</h3><p>Mensen solliciteren zelf bij je.</p></li>
+      <li class="fade hoe__eind"><span class="hoe__nr">04</span><p class="hoe__wie">Koekoek Creative</p><h3>Neem je iemand aan? Dan sturen we een factuur.</h3><p>Anders niet.</p></li>
+    </ol>
     <p class="hoe__belofte fade">Garanderen dat je iemand aanneemt doen we niet. Wel dat we 100% gratis werken als het niet lukt.</p>
   </div>
 </section>
@@ -136,6 +137,38 @@
     <li class="fade"><span class="mech__icoon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.500" width="18" height="13" rx="3"/><path d="M4 7.500l8 6 8-6"/></svg></span><b>Vaak binnen 1 dag de eerste sollicitanten</b></li>
     <li class="fade"><span class="mech__icoon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.500 2.800v5.400c0 4.600-3.100 8-7.500 9.800-4.400-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="M8.600 12l2.400 2.400 4.400-4.800"/></svg></span><b>Niemand aangenomen? Dan werken wij 100% gratis.</b></li>
   </ul>
+</section>
+
+<!-- ============ Probleem, met uitleg in scènes (VSL) ============ -->
+<section class="sectie vslsectie" id="verhaal">
+  <div class="wrap">
+    <div class="sectiekop sectiekop--breed fade">
+      <p class="kicker">Al eens een recruiter ingehuurd?</p>
+      <h2>Waarom er niemand reageert <span class="zacht">op je vacature.</span></h2>
+      <p class="lead">Op vacaturesites zit alleen de 15% die actief op zoek is. De andere 85% heeft gewoon een baan, maar staat wel open voor een goed aanbod.</p>
+    </div>
+    <div class="vslplek fade"><div data-motion="vsl"></div></div>
+  </div>
+</section>
+
+<!-- ============ Het systeem ============ -->
+<section class="sectie systeem" id="werkwijze">
+  <div class="wrap">
+    <div class="sectiekop sectiekop--breed fade">
+      <p class="kicker">Onze aanpak</p>
+      <h2>Van kennismaking tot <span class="zacht">nieuwe collega.</span></h2>
+      <p class="lead">Wij regelen de werving, jij voert de gesprekken.</p>
+    </div>
+    <ol class="stappen stappen--6">
+      <li class="fade"><span class="stappen__nr">01<i>/06</i></span><h3>Marktonderzoek in jouw regio</h3><p>We kijken hoeveel geschikte vakmensen er bij jou in de buurt rondlopen.</p></li>
+      <li class="fade"><span class="stappen__nr">02<i>/06</i></span><h3>Profiel en vacaturetekst</h3><p>Geschreven in gewone mensentaal over het werk, de uren, het salaris en de collega's.</p></li>
+      <li class="fade"><span class="stappen__nr">03<i>/06</i></span><h3>Vacaturewebsite met korte quiz</h3><p>Solliciteren in een paar tikken op de telefoon, zonder gedoe met cv of motivatiebrief.</p></li>
+      <li class="fade"><span class="stappen__nr">04<i>/06</i></span><h3>Advertenties met je eigen team</h3><p>We draaien lokale campagnes op Facebook en Instagram met foto's en video's van je eigen mensen.</p></li>
+      <li class="fade"><span class="stappen__nr">05<i>/06</i></span><h3>Kandidaten direct in je mail</h3><p>Elke sollicitatie komt met de antwoorden uit de quiz bij jou binnen.</p></li>
+      <li class="fade"><span class="stappen__nr">06<i>/06</i></span><h3>Elke week bijsturen</h3><p>We zien precies welke advertentie de beste kandidaten oplevert en zetten daar meer budget op.</p></li>
+    </ol>
+    <p class="regie__slot fade">Jij spreekt de kandidaten <span class="zacht">en kiest wie bij je past.</span></p>
+  </div>
 </section>
 
 <!-- ============ Cases ============ -->
@@ -209,36 +242,6 @@
   </div>
 </section>
 
-<!-- ============ Aanbod: gratis voorbeeldcampagne ============ -->
-<section class="sectie aanbod" id="aanbod">
-  <div class="wrap">
-    <div class="aanbod__paneel fade">
-      <div class="aanbod__tekst">
-        <span class="chip chip--ink">Ons aanbod</span>
-        <h2>Gratis voorbeeldcampagne binnen 6 uur.</h2>
-        <p class="lead">Je krijgt een eigen vacaturewebsite met een korte quiz, helemaal in jouw stijl en geschreven voor de mensen die jij zoekt. Zo zie je precies wat elke euro oplevert.</p>
-        <ul class="aanbod__lijst">
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Een eigen vacaturewebsite</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Een korte sollicitatiequiz</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>In jouw stijl en de taal van het vak</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Volledig doorgemeten</li>
-        </ul>
-        <button class="btn btn--ink" type="button" data-open="quiz">Gratis voorbeeldcampagne binnen 6 uur<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-        <ul class="trust trust--ink aanbod__usps">
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Niemand aangenomen? Dan werken wij 100% gratis.</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Mensen die zelf bij je solliciteren</li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Tot 87% goedkoper dan een recruiter</li>
-        </ul>
-      </div>
-      <div class="aanbod__beeld">
-        <span class="aanbod__label">Voorbeelden van BouwFix Noord en EEW</span>
-        <figure class="advert" style="--r:-2deg"><img src="img/bf-ad-brommer.webp" alt="Vacature-advertentie van BouwFix Noord voor een BBL onderhoudsmonteur" width="640" height="800" loading="lazy"></figure>
-        <div class="phone phone--video"><div class="phone__scherm"><img src="img/st-eew.webp" alt="Vacature-advertentie van EEW Energy from Waste in Delfzijl" width="720" height="1280" loading="lazy"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ Reviews ============ -->
 <section class="sectie reviews" id="reviews">
   <div class="wrap">
@@ -279,35 +282,33 @@
   </div>
 </section>
 
-<!-- ============ Probleem, met uitleg in scènes (VSL) ============ -->
-<section class="sectie vslsectie" id="verhaal">
+<!-- ============ Aanbod: gratis voorbeeldcampagne ============ -->
+<section class="sectie aanbod" id="aanbod">
   <div class="wrap">
-    <div class="sectiekop sectiekop--breed fade">
-      <p class="kicker">Al eens een recruiter ingehuurd?</p>
-      <h2>Waarom er niemand reageert <span class="zacht">op je vacature.</span></h2>
-      <p class="lead">Op vacaturesites zit alleen de 15% die actief op zoek is. De andere 85% heeft gewoon een baan, maar staat wel open voor een goed aanbod.</p>
+    <div class="aanbod__paneel fade">
+      <div class="aanbod__tekst">
+        <span class="chip chip--ink">Ons aanbod</span>
+        <h2>Gratis voorbeeldcampagne binnen 6 uur.</h2>
+        <p class="lead">Je krijgt een eigen vacaturewebsite met een korte quiz, helemaal in jouw stijl en geschreven voor de mensen die jij zoekt. Zo zie je precies wat elke euro oplevert.</p>
+        <ul class="aanbod__lijst">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Een eigen vacaturewebsite</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Een korte sollicitatiequiz</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>In jouw stijl en de taal van het vak</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 6.500"/></svg>Volledig doorgemeten</li>
+        </ul>
+        <button class="btn btn--ink" type="button" data-open="quiz">Gratis voorbeeldcampagne binnen 6 uur<svg class="btn__pijl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        <ul class="trust trust--ink aanbod__usps">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Niemand aangenomen? Dan werken wij 100% gratis.</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Mensen die zelf bij je solliciteren</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M6.500 10.2l2.4 2.4 4.6-5"/></svg>Tot 87% goedkoper dan een recruiter</li>
+        </ul>
+      </div>
+      <div class="aanbod__beeld">
+        <span class="aanbod__label">Voorbeelden van BouwFix Noord en EEW</span>
+        <figure class="advert" style="--r:-2deg"><img src="img/bf-ad-brommer.webp" alt="Vacature-advertentie van BouwFix Noord voor een BBL onderhoudsmonteur" width="640" height="800" loading="lazy"></figure>
+        <div class="phone phone--video"><div class="phone__scherm"><img src="img/st-eew.webp" alt="Vacature-advertentie van EEW Energy from Waste in Delfzijl" width="720" height="1280" loading="lazy"></div></div>
+      </div>
     </div>
-    <div class="vslplek fade"><div data-motion="vsl"></div></div>
-  </div>
-</section>
-
-<!-- ============ Het systeem ============ -->
-<section class="sectie systeem" id="werkwijze">
-  <div class="wrap">
-    <div class="sectiekop sectiekop--breed fade">
-      <p class="kicker">Onze aanpak</p>
-      <h2>Van kennismaking tot <span class="zacht">nieuwe collega.</span></h2>
-      <p class="lead">Wij regelen de werving, jij voert de gesprekken.</p>
-    </div>
-    <ol class="stappen stappen--6">
-      <li class="fade"><span class="stappen__nr">01<i>/06</i></span><h3>Marktonderzoek in jouw regio</h3><p>We kijken hoeveel geschikte vakmensen er bij jou in de buurt rondlopen.</p></li>
-      <li class="fade"><span class="stappen__nr">02<i>/06</i></span><h3>Profiel en vacaturetekst</h3><p>Geschreven in gewone mensentaal over het werk, de uren, het salaris en de collega's.</p></li>
-      <li class="fade"><span class="stappen__nr">03<i>/06</i></span><h3>Vacaturewebsite met korte quiz</h3><p>Solliciteren in een paar tikken op de telefoon, zonder gedoe met cv of motivatiebrief.</p></li>
-      <li class="fade"><span class="stappen__nr">04<i>/06</i></span><h3>Advertenties met je eigen team</h3><p>We draaien lokale campagnes op Facebook en Instagram met foto's en video's van je eigen mensen.</p></li>
-      <li class="fade"><span class="stappen__nr">05<i>/06</i></span><h3>Kandidaten direct in je mail</h3><p>Elke sollicitatie komt met de antwoorden uit de quiz bij jou binnen.</p></li>
-      <li class="fade"><span class="stappen__nr">06<i>/06</i></span><h3>Elke week bijsturen</h3><p>We zien precies welke advertentie de beste kandidaten oplevert en zetten daar meer budget op.</p></li>
-    </ol>
-    <p class="regie__slot fade">Jij spreekt de kandidaten <span class="zacht">en kiest wie bij je past.</span></p>
   </div>
 </section>
 
