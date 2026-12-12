@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Motion-componenten · demo</title>
+<link rel="icon" href="../../img/koekoek-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="motion.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Outfit', system-ui, sans-serif; color: #064746; background: #fcfdfb; -webkit-font-smoothing: antialiased; }
+  .d-sec { padding: clamp(40px, 7vw, 90px) clamp(16px, 4vw, 44px); }
+  .d-wrap { max-width: 1280px; margin: 0 auto; }
+  .d-kop { margin: 0 0 clamp(20px, 3vw, 36px); font-size: clamp(1.5rem, 3vw, 2.3rem); font-weight: 500; letter-spacing: -.035em; }
+  .d-kop small { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 500; letter-spacing: 0; opacity: .6; }
+  .d-mint { background: linear-gradient(165deg, #b6eaca, #98dab1); }
+  .d-ink { background: linear-gradient(160deg, #064746, #03302f 70%); color: #fff; }
+  .d-surface { background: #f5f6f4; }
+  .d-twee { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; }
+  .d-twee h1 { margin: 0; font-size: clamp(2rem, 4.6vw, 4.2rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.03; max-width: 14ch; }
+  @media (max-width: 760px) { .d-twee { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<section class="d-sec d-mint" id="hero-licht">
+  <div class="d-wrap d-twee">
+    <div><h1>Wij vinden jouw volgende collega.</h1></div>
+    <div data-motion="hero-sollicitanten"></div>
+  </div>
+</section>
+
+<section class="d-sec d-ink" id="hero-donker">
+  <div class="d-wrap d-twee">
+    <div><h1>Dezelfde telefoon op een donkere achtergrond.</h1></div>
+    <div data-motion="hero-sollicitanten" data-variant="meldingen"></div>
+  </div>
+</section>
+
+<section class="d-sec" id="vsl-demo">
+  <div class="d-wrap">
+    <h2 class="d-kop"><small>data-motion="vsl"</small>Waarom er niemand reageert op je vacature.</h2>
+    <div data-motion="vsl"></div>
+  </div>
+</section>
+
+<section class="d-sec d-surface" id="flow-intechneau-demo">
+  <div class="d-wrap">
+    <h2 class="d-kop"><small>data-motion="flow-intechneau"</small>Van advertentie tot sollicitant.</h2>
+    <div data-motion="flow-intechneau"></div>
+  </div>
+</section>
+
+<section class="d-sec d-ink" id="flow-adg-demo">
+  <div class="d-wrap">
+    <h2 class="d-kop"><small>data-motion="flow-adg"</small>ADG Groep, verkoopadviseur Veendam.</h2>
+    <div data-motion="flow-adg"></div>
+  </div>
+</section>
+
+<section class="d-sec" id="flow-bouwfix-demo">
+  <div class="d-wrap">
+    <h2 class="d-kop"><small>data-motion="flow-bouwfix" (optioneel)</small>BouwFix Noord.</h2>
+    <div data-motion="flow-bouwfix"></div>
+  </div>
+</section>
+
+<section class="d-sec d-surface">
+  <div class="d-wrap">
+    <h2 class="d-kop"><small>data-motion="tool-bremer" (extra)</small>3D-ontwerp en offerte van Bremer Dakkapellen.</h2>
+    <div style="max-width:760px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(3,48,47,.5)"><div data-motion="tool-bremer"></div></div>
+  </div>
+</section>
+
+<section class="d-sec" id="aanbod"><div class="d-wrap"><h2 class="d-kop"><small>anker</small>#aanbod</h2></div></section>
+<section class="d-sec" id="terugbellen"><div class="d-wrap"><h2 class="d-kop"><small>anker</small>#terugbellen</h2></div></section>
+
+<script src="motion.js" defer></script>
+</body>
+</html>
