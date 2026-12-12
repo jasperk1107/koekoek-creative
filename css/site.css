@@ -1398,3 +1398,4 @@ form.is-bezig button[type="submit"] { opacity: .6; pointer-events: none; }
 .greviews,:has(> .greviews__g){display:none!important}
 :is(b,em,i):has(> .x){display:none!important}
 .hero__trust{margin-top:22px}
+.hero__trust--boven{margin:0 0 26px}
