@@ -1413,3 +1413,5 @@ form.is-bezig button[type="submit"] { opacity: .6; pointer-events: none; }
 .hoe .hoe__belofte { margin-top: 20px; }
 @media (max-width: 900px) { .hoe__stappen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .hoe__stappen { grid-template-columns: minmax(0, 1fr); } .hoe__stappen li { min-height: 0; } .hoe__nr { padding-bottom: 12px; } }
+.bewijs__grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.bewijs__grid--2{grid-template-columns:minmax(0,1fr)}}
